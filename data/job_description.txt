@@ -1,0 +1,14 @@
+Job Title: Senior Data Scientist
+
+Responsibilities:
+- Develop and deploy machine learning models for predictive analytics.
+- Work with large datasets using SQL and Python (Pandas, NumPy).
+- Collaborate with engineering teams to integrate models into production.
+- Communicate findings to stakeholders using visualization tools (Tableau, PowerBI).
+
+Requirements:
+- 5+ years of experience in Data Science or Machine Learning.
+- Strong proficiency in Python and SQL.
+- Experience with deep learning frameworks (TensorFlow, PyTorch).
+- Knowledge of cloud platforms (AWS, GCP, or Azure).
+- Excellent communication skills.
